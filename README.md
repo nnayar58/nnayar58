@@ -25,4 +25,4 @@ I enjoy building software that turns messy, real-world data into useful insights
 
 **Engineering:** REST APIs, Flask, React, Selenium, Git, Docker, Azure
 
-I am interested in Summer 2027 software engineering internships in California, particularly roles that combine software development, analytical problem-solving, and measurable real-world impact.
+I am interested in Summer 2027 software engineering internships, particularly roles that combine software development, analytical problem-solving, and measurable real-world impact.
